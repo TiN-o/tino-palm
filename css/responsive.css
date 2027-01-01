@@ -13,3 +13,7 @@
 @media (min-width: 768px) {
   .split { grid-template-columns: 1fr 1fr; }
 }
+
+@media (min-width: 900px) {
+  .products { grid-template-columns: repeat(4, 1fr); }
+}

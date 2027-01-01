@@ -8,3 +8,6 @@
 
 ## Phase 2
 - Added logo, About and Why Choose Us sections. Story and quality details pending.
+
+## Phase 3
+- Added product cards and size preselection. Prices pending.

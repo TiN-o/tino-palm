@@ -3,4 +3,4 @@ One-page website for selling local palm oil, with ordering through WhatsApp.
 
 Built with HTML, CSS and vanilla JavaScript. Open `index.html` in a browser; no build step.
 
-Status: Phase 2 (about and quality), awaiting approval.
+Status: Phase 3 (products), awaiting approval.
