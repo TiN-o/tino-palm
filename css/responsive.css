@@ -1,0 +1,11 @@
+/* Mobile-first: base styles are in style.css. Larger-screen rules go here. */
+@media (min-width: 768px) {
+  :root { --space-4: 6rem; }
+}
+
+@media (min-width: 768px) {
+  .js .nav-toggle { display: none; }
+  .js .nav-menu { display: flex; width: auto; flex-direction: row; align-items: center; }
+  .hero { align-items: center; }
+  .hero::after { background: linear-gradient(90deg, rgba(35,20,12,.88), rgba(35,20,12,.6) 50%, rgba(35,20,12,.15)); }
+}
