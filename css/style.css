@@ -43,3 +43,28 @@ a { color: var(--green); }
 .hero h1 { color: var(--white); margin-block: 0; max-width: 14ch; }
 .hero p { max-width: 34rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+/* Phones: photo on top, text below, so the pour stays visible */
+@media (max-width: 767px) {
+  .hero { flex-direction: column; align-items: stretch; justify-content: flex-start; padding-top: 0; }
+  .hero-photo { position: static; z-index: 0; height: 46svh; min-height: 260px; object-position: 78% center; }
+  .hero-content { padding-top: var(--space-3); }
+  .hero::after { content: none; }
+}
+
+/* Brand */
+.site-header { background: #fdf4e1; }
+.brand { display: flex; align-items: center; gap: var(--space-1); }
+.brand-name span { color: var(--green); }
+.brand img { width: 70px; height: 40px; }
+
+/* About and quality */
+.split { display: grid; gap: var(--space-3); align-items: center; }
+figure { margin: 0; }
+figure img, .banner { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
+figcaption { font-size: .85rem; margin-top: var(--space-1); }
+.todo { padding: var(--space-1) var(--space-2); border: 2px dashed var(--amber); border-radius: var(--radius); }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--space-2); padding: 0; list-style: none; }
+.features li { padding: var(--space-2); background: var(--cream); border-radius: var(--radius); }
+.features svg { width: 40px; height: 40px; fill: none; stroke: var(--green); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.banner { max-width: 710px; margin: var(--space-3) auto 0; }

@@ -5,3 +5,6 @@
 
 ## Phase 1
 - Added responsive navigation, mobile menu and hero. Hero photo pending.
+
+## Phase 2
+- Added logo, About and Why Choose Us sections. Story and quality details pending.
