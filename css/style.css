@@ -76,4 +76,12 @@ figcaption { font-size: .85rem; margin-top: var(--space-1); }
 .card h3 { margin-bottom: 0; }
 .card .price { margin-block: var(--space-1); font-weight: 600; color: var(--green); }
 .card .btn { margin-top: auto; padding-inline: var(--space-1); text-align: center; line-height: 1.2; }
-#order select { display: block; width: min(100%, 24rem); min-height: 48px; padding-inline: var(--space-1); font: inherit; border-radius: var(--radius); }
+
+/* Order form */
+.order-form { max-width: 34rem; }
+.field { margin-bottom: var(--space-2); }
+.field label { display: block; font-weight: 600; }
+.field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: var(--space-1); font: inherit; border: 1px solid var(--brown); border-radius: var(--radius); background: var(--white); color: var(--brown); }
+.field [aria-invalid="true"] { border: 2px solid var(--palm-red); }
+.error { margin: 0; color: var(--palm-red); font-size: .9rem; }
+.summary { font-weight: 600; color: var(--green); }

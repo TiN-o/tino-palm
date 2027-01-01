@@ -11,3 +11,6 @@
 
 ## Phase 3
 - Added product cards and size preselection. Prices pending.
+
+## Phase 4
+- Added prices and order form. WhatsApp number pending.

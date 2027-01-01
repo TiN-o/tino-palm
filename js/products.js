@@ -1,9 +1,9 @@
 // Edit sizes and prices here. Use a number in GH₵, or null if not yet confirmed.
 const PRODUCTS = [
-  { id: '1l', size: '1 Litre', price: null, note: 'Handy for small households.' },
-  { id: '2l', size: '2 Litres', price: null, note: 'For regular home cooking.' },
-  { id: '5l', size: '5 Litres', price: null, note: 'For families and food vendors.' },
-  { id: '10l', size: '10 Litres', price: null, note: 'For businesses and bulk buyers.' },
+  { id: '1l', size: '1 Litre', price: 20, note: 'Handy for small households.' },
+  { id: '2l', size: '2 Litres', price: 25, note: 'For regular home cooking.' },
+  { id: '5l', size: '5 Litres', price: 40, note: 'For families and food vendors.' },
+  { id: '10l', size: '10 Litres', price: 100, note: 'For businesses and bulk buyers.' },
 ];
 
 const list = document.querySelector('#product-list');

@@ -78,9 +78,43 @@
     <section id="order" class="section">
       <div class="container">
         <h2>Place Your Order</h2>
-        <label for="size">Product size</label>
-        <select id="size" name="size"><option value="">Choose a size</option></select>
-        <p>The full order form arrives in Phase 4.</p>
+        <p>Choose your preferred size and let us prepare your order. We deliver to all regions of Ghana.</p>
+        <form id="order-form" class="order-form" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" autocomplete="name" required>
+            <p class="error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" type="tel" autocomplete="tel" placeholder="0XX XXX XXXX" required>
+            <p class="error" id="phone-error"></p>
+          </div>
+          <div class="field">
+            <label for="size">Product size</label>
+            <select id="size" required><option value="">Choose a size</option></select>
+            <p class="error" id="size-error"></p>
+          </div>
+          <div class="field">
+            <label for="quantity">Quantity</label>
+            <input id="quantity" type="number" min="1" step="1" value="1" inputmode="numeric" required>
+            <p class="error" id="quantity-error"></p>
+          </div>
+          <div class="field">
+            <label for="location">Delivery location (town and region)</label>
+            <input id="location" required>
+            <p class="error" id="location-error"></p>
+          </div>
+          <div class="field">
+            <label for="notes">Additional instructions (optional)</label>
+            <textarea id="notes" rows="3"></textarea>
+            <p class="error" id="notes-error"></p>
+          </div>
+          <p class="summary" id="summary" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">Send order on WhatsApp</button>
+          <p id="status" role="status"></p>
+        </form>
+        <noscript><p>Please turn on JavaScript to order.</p></noscript>
       </div>
     </section>
     <section id="contact" class="section">
